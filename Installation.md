@@ -72,3 +72,12 @@ Make the binary executable if needed:
 ```bash
 chmod +x qrew
 ```
+
+### 3. Load Stimulus File
+- Click **"Load Stimulus File"**
+- Select your measurement sweep file (`.mp4`, `.mlv`, or `.wav`)
+- **Important**: Ensure sweep files follow the naming convention:
+  - Format: `[prefix]-[CHANNEL].[extension]`
+  - Examples: `sweep-L.mp4`, `test-R.mlv`, `signal-C.wav`
+  - The channel code must be immediately before the file extension
+- Qrew will automatically detect all compatible sweep files in the same directory
