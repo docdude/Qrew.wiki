@@ -1,6 +1,6 @@
 # Qrew Wiki
 
-Welcome to the Qrew wiki! Qrew is a professional automated loudspeaker measurement system that integrates with REW (Room EQ Wizard) to streamline the process of measuring multi-channel audio systems.
+Welcome to the Qrew wiki! Qrew is a single Python‑based GUI application that automates capturing and processing loudspeaker measurements through Room EQ Wizard (REW) API to streamline the process of measuring multi-channel audio systems.
 
 ## 📋 Table of Contents
 
@@ -15,7 +15,7 @@ Welcome to the Qrew wiki! Qrew is a professional automated loudspeaker measureme
 
 ## 🎯 What is Qrew?
 
-Qrew automates the tedious process of measuring multiple speaker channels at various microphone positions. Instead of manually triggering measurements and moving between positions, Qrew orchestrates the entire workflow, making professional acoustic measurements faster and more consistent.
+Qrew automates the tedious process of measuring multiple speaker channels at various microphone positions. Instead of manually triggering measurements and moving between positions, Qrew orchestrates the entire workflow, making acoustic measurements faster and more consistent.
 
 ### Key Benefits
 
@@ -28,7 +28,7 @@ Qrew automates the tedious process of measuring multiple speaker channels at var
 ## 🚀 Quick Start
 
 1. Install [VLC Media Player](https://www.videolan.org/vlc/)
-2. Install [REW](https://www.roomeqwizard.com/) with API license
+2. Install [REW](https://www.roomeqwizard.com/) with Pro upgrade license for full API functionality
 3. Download Qrew from the [Releases](https://github.com/docdude/Qrew/releases) page
 4. Launch REW first and enable the API
 5. Run Qrew and start measuring!
