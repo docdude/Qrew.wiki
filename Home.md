@@ -4,7 +4,7 @@
   <img src="images/Qrew_logo.svg" alt="Qrew Logo" width="200"/>
 </div>
 
-Welcome to the Qrew wiki! Qrew is a professional automated loudspeaker measurement system that integrates with REW (Room EQ Wizard) to streamline the process of measuring multi-channel audio systems.
+Welcome to the Qrew wiki! Qrew is a single Python‑based GUI application that automates capturing and processing loudspeaker measurements through Room EQ Wizard (REW) API to streamline the process of measuring multi-channel audio systems. 
 
 ## 📋 Table of Contents
 
